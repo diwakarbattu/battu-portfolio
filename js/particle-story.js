@@ -22,11 +22,11 @@
   const vecCanvas = section.querySelector(".pstory-vector");
   const bikeEl = section.querySelector(".pstory-bike");
   const cueEl = section.querySelector(".pstory-cue");
-  const BIKE_URL = "/images/particles/bike-wide.webp?v=10"; // 2D illustration of the motorcycle on a designed misty-hills scene (tools/particles/make_bike_scene.py)
+  const BIKE_URL = "/images/particles/ux-banner.png"; // 2D illustration of the motorcycle on a designed misty-hills scene (tools/particles/make_bike_scene.py)
   // Ashish's helmet-cam footage on his Himalayan 450 (14s, 15fps, keyframe every second), scrubbed by the scroll
   const RIDE_URL = "/images/particles/ashish-ride.mp4?v=1",
-    RIDE_POSTER = "/images/particles/ashish-ride-poster.webp?v=1";
-  const BIKE_SMALL_URL = "/images/particles/bike-wide-sm.webp?v=10"; // small copy the particles take their colours from
+    RIDE_POSTER = "/images/particles/BgBook.png";
+  const BIKE_SMALL_URL = "/images/particles/ux-banner.png"; // small copy the particles take their colours from
   // MacBook Pro mockup (transparent screen at MAC_SCREEN, in image pixels)
   const MAC_URL = "/images/particles/macbook-pro.webp?v=1",
     MAC_SCREEN = [165, 99, 950, 594],
@@ -35,8 +35,8 @@
   // Introduction lines (from the About page); the highlighted word is drawn in orange
   const QUESTIONS = [
     { text: "Let's meet Diwakar.", hl: "diwakar" },
-    { text: "I love motorcycles.", hl: "motorcycles" },
-    { text: "Food. Photography.", hl: "photography" },
+    { text: "I love books.", hl: "books" },
+    { text: "Food. technologies.", hl: "technologies" },
     { text: "12+ years in design.", hl: "12" },
   ];
   const NQ = QUESTIONS.length;
