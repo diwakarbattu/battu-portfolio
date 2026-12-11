@@ -22,11 +22,11 @@
   const vecCanvas = section.querySelector(".pstory-vector");
   const bikeEl = section.querySelector(".pstory-bike");
   const cueEl = section.querySelector(".pstory-cue");
-  const BIKE_URL = "/images/particles/ux-banner.png"; // 2D illustration of the motorcycle on a designed misty-hills scene (tools/particles/make_bike_scene.py)
+  const BIKE_URL = "/images/particles/ux-banner.webp"; // 2D illustration of the motorcycle on a designed misty-hills scene (tools/particles/make_bike_scene.py)
   // Ashish's helmet-cam footage on his Himalayan 450 (14s, 15fps, keyframe every second), scrubbed by the scroll
-  const RIDE_URL = "/images/particles/ashish-ride.mp4?v=1",
-    RIDE_POSTER = "/images/particles/BgBook.png";
-  const BIKE_SMALL_URL = "/images/particles/ux-banner.png"; // small copy the particles take their colours from
+  //const RIDE_URL = "/images/particles/ashish-ride.mp4?v=1",
+  RIDE_POSTER = "/images/particles/BgBook.webp";
+  const BIKE_SMALL_URL = "/images/particles/ux-banner.webp"; // small copy the particles take their colours from
   // MacBook Pro mockup (transparent screen at MAC_SCREEN, in image pixels)
   const MAC_URL = "/images/particles/macbook-pro.webp?v=1",
     MAC_SCREEN = [165, 99, 950, 594],
@@ -1203,8 +1203,8 @@ void main(){
         const c = navigator.connection;
         if (!(c && c.saveData)) {
           rideVideo.preload = "auto";
-          rideVideo.src = RIDE_URL;
-          rideVideo.pause();
+          //rideVideo.src = RIDE_URL;
+          // rideVideo.pause();
         }
       }, 400);
     })

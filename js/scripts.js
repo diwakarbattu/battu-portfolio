@@ -300,11 +300,11 @@ function initPage() {
     }
   })();
 
-  // Chatbot — rule-based Q&A sourced from Ashish's resume, plus a lead-capture form
+  // Chatbot — rule-based Q&A sourced from Diwakar's resume, plus a lead-capture form
   (function () {
-    const ASHISH_EMAIL = "ashishprasad768@gmail.com";
+    const DIWAKAR_EMAIL = "diwakarbattu@gmail.com";
     const LEAD_TO = "info@3anomaly.com";
-    const LEAD_CC = ASHISH_EMAIL;
+    const LEAD_CC = DIWAKAR_EMAIL;
 
     const root = document.getElementById("chatbot");
     const toggle = document.getElementById("chatbotToggle");
@@ -320,7 +320,7 @@ function initPage() {
       {
         keywords: [
           "who is",
-          "about ashish",
+          "about diwakar",
           "tell me about",
           "yourself",
           "introduce",
@@ -428,7 +428,7 @@ function initPage() {
           "available",
         ],
         answer:
-          "I'd love to connect you directly — pop your name, email and phone number in below and I'll pass it straight to Ashish.",
+          "I'd love to connect you directly — pop your name, email and phone number in below and I'll pass it straight to Diwakar.",
         isLead: true,
       },
     ];
@@ -472,10 +472,10 @@ function initPage() {
       } else {
         addMessage(
           "bot",
-          "I don't have that in Ashish's resume, but you can reach him directly at <a href=\"mailto:" +
-            ASHISH_EMAIL +
+          "I don't have that in Diwakar's resume, but you can reach him directly at <a href=\"mailto:" +
+            DIWAKAR_EMAIL +
             '">' +
-            ASHISH_EMAIL +
+            DIWAKAR_EMAIL +
             "</a> for more information — or leave your details below and I'll pass them along.",
         );
         showLeadForm();
@@ -491,7 +491,7 @@ function initPage() {
         greeted = true;
         addMessage(
           "bot",
-          "Hi! I'm Ashish's assistant. Ask me about his experience, skills or projects — or leave your details and I'll pass them along.",
+          "Hi! I'm Diwakar's assistant. Ask me about his experience, skills or projects — or leave your details and I'll pass them along.",
         );
       }
     }
@@ -541,7 +541,7 @@ function initPage() {
           email +
           "\nPhone: " +
           phone +
-          "\n\nSent via the chatbot on ashishprasad.com",
+          "\n\nSent via the chatbot on battu-portfolio.vercel.app",
       );
       const mailtoUrl =
         "mailto:" +
@@ -559,7 +559,7 @@ function initPage() {
         "bot",
         "Thanks " +
           name.replace(/</g, "&lt;") +
-          "! I've opened your email app with these details ready to send to Ashish.",
+          "! I've opened your email app with these details ready to send to Diwakar.",
       );
       leadForm.hidden = true;
       leadForm.reset();
@@ -1801,8 +1801,8 @@ function initPage() {
   (function () {
     const el = document.getElementById("visitorCount");
     if (!el) return;
-    const BASE_OFFSET = 12483;
-    const key = "ashish_portfolio_visitor_count";
+    const BASE_OFFSET = 1000;
+    const key = "battu_portfolio_visitor_count";
     function showFallback() {
       let count = parseInt(localStorage.getItem(key), 10);
       if (!count || isNaN(count)) count = BASE_OFFSET;
@@ -1812,7 +1812,9 @@ function initPage() {
       } catch (e) {}
       el.textContent = count.toLocaleString();
     }
-    fetch("https://abacus.jasoncameron.dev/hit/ashishprasad-com/visitors")
+    fetch(
+      "https://abacus.jasoncameron.dev/hit/battu-portfolio.vercel.app/visitors",
+    )
       .then((r) => (r.ok ? r.json() : Promise.reject(r)))
       .then((data) => {
         if (typeof data.value !== "number")
