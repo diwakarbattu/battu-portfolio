@@ -2985,7 +2985,7 @@ a.rec-person:focus-visible,
       rgba(0, 0, 0, 0.38) 47%,
       rgba(0, 0, 0, 0.08) 68%
     ),
-    url("../images/slogan_portrait_v2.webp") 65% 35% / cover no-repeat;
+    url("../images/hero_portrait_v3.webp") 65% 35% / cover no-repeat;
 }
 
 .slogan .inner {
