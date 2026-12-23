@@ -16,7 +16,7 @@
     <!-- End Google Tag Manager -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="Rerihz3d8A-SE0pVNWybXHpyurT43GGqMCMlD0_qmos" />
-    <title>Diwakar Battu | Product Designer & Design Consultant</title>
+    <title>Diwakar Battu | Product Designer & Frontend Developer</title>
     <meta name="description"
         content="Product designer and design consultant helping SaaS, healthcare and enterprise teams turn complex problems into clear, high-converting experiences." />
     <link rel="canonical" href="https://battu-portfolio.vercel.app/" />
@@ -58,6 +58,7 @@
     <script defer src="js/scripts.js"></script>
     <script defer src="js/page-init.js"></script>
     <script defer src="js/hero.js"></script>
+    <script defer src="js/portfolio-music.js"></script>
 
     <script>document.documentElement.classList.add("hero-pending"); setTimeout(function () { document.documentElement.classList.remove("hero-pending") }, 4000); if (window.matchMedia("(min-width:851px) and (prefers-reduced-motion:no-preference)").matches && "IntersectionObserver" in window) document.documentElement.classList.add("pintro");</script>
     <script type="application/ld+json">
@@ -1335,6 +1336,16 @@
             <path
                 d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />
         </svg><span>Call +91 99896 36733</span></a>
+
+    <div class="pm-player">
+        <audio id="pm-audio" src="audio/ambient.mp3" loop preload="none"></audio>
+        <p id="pm-message" class="pm-message" role="status"></p>
+        <button id="pm-toggle" class="pm-toggle" type="button" aria-label="Play background music">
+            <span class="pm-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+            <span id="pm-label">Sound</span>
+            <span id="pm-icon" class="pm-icon" aria-hidden="true">▶</span>
+        </button>
+    </div>
     <!-- End Call button -->
 </body>
 

@@ -551,12 +551,11 @@ p {
   background-color: #0b0e0f;
   transform-origin: 78% 18%;
 }
-
 .hero-media::before {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("../images/hero_portrait_v3.webp");
+  background-image: url("../images/hero_portrait_v3.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: 80% 30%;
@@ -6228,4 +6227,116 @@ button {
 }
 .w-95 {
   width: 95% !important;
+}
+/* Floating music player: namespaced to avoid conflicts with your portfolio. */
+.pm-player {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.pm-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 17px;
+  border: 1px solid #575757;
+  border-radius: 999px;
+  background: #181818;
+  color: #fff;
+  box-shadow: 0 5px 20px #0003;
+  font:
+    500 13px/1.2 system-ui,
+    sans-serif;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+.pm-toggle:hover {
+  background: #303030;
+  border-color: #aaa;
+}
+.pm-toggle:focus-visible {
+  outline: 3px solid #76d8b0;
+  outline-offset: 4px;
+}
+.pm-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+}
+.pm-wave span {
+  width: 3px;
+  height: 7px;
+  background: #b8f1d6;
+  border-radius: 3px;
+}
+.pm-wave span:nth-child(2) {
+  height: 15px;
+}
+.pm-wave span:nth-child(3) {
+  height: 10px;
+}
+.pm-wave span:nth-child(4) {
+  height: 18px;
+}
+.pm-toggle.is-playing .pm-wave span {
+  animation: pm-wave 0.85s ease-in-out infinite alternate;
+}
+.pm-toggle.is-playing .pm-wave span:nth-child(2) {
+  animation-delay: -0.3s;
+}
+.pm-toggle.is-playing .pm-wave span:nth-child(3) {
+  animation-delay: -0.5s;
+}
+.pm-toggle.is-playing .pm-wave span:nth-child(4) {
+  animation-delay: -0.15s;
+}
+.pm-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+.pm-message {
+  max-width: 240px;
+  margin: 0;
+  padding: 8px 12px;
+  background: #181818;
+  color: #fff;
+  border-radius: 9px;
+  font:
+    13px/1.5 system-ui,
+    sans-serif;
+}
+.pm-message:empty {
+  display: none;
+}
+@keyframes pm-wave {
+  from {
+    transform: scaleY(0.45);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@media (max-width: 600px) {
+  .pm-player {
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pm-toggle {
+    transition: none;
+  }
+  .pm-toggle.is-playing .pm-wave span {
+    animation: none;
+  }
 }
